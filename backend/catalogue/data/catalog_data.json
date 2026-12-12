@@ -1,0 +1,1175 @@
+{
+  "business": {
+    "name": "Bees Bloom",
+    "tagline": "Scented handmade affordable candle · Wax melts · Wax sachets",
+    "whatsapp_number": "919123064524",
+    "banner_image": "brand/bees_bloom_banner.jpg"
+  },
+  "collections": [
+    {
+      "name": "Flower Candles",
+      "slug": "flower-candles",
+      "tagline": "Handcrafted floral blooms in soft wax",
+      "order": 1
+    },
+    {
+      "name": "The Most Cheapest Candle",
+      "slug": "the-most-cheapest-candle",
+      "tagline": "Pocket-friendly gifts & daily glow",
+      "order": 2
+    },
+    {
+      "name": "Teddy Bear",
+      "slug": "teddy-bear",
+      "tagline": "Adorable teddy keepsake candles",
+      "order": 3
+    },
+    {
+      "name": "Tealight Collection",
+      "slug": "tealight-collection",
+      "tagline": "Scented, unscented & shaped tealights",
+      "order": 4
+    },
+    {
+      "name": "Valentine Collection",
+      "slug": "valentine-collection",
+      "tagline": "Romantic hearts, bowls & couple candles",
+      "order": 5
+    },
+    {
+      "name": "Mithai Candles",
+      "slug": "mithai-candles",
+      "tagline": "Festive Indian sweet-inspired candles",
+      "order": 6
+    },
+    {
+      "name": "Strawberry Jam Jar",
+      "slug": "strawberry-jam-jar",
+      "tagline": "Berry-filled glass jar candles",
+      "order": 7
+    },
+    {
+      "name": "Coffee",
+      "slug": "coffee",
+      "tagline": "Rich layered coffee latte candles",
+      "order": 8
+    },
+    {
+      "name": "Cake And Cream",
+      "slug": "cake-and-cream",
+      "tagline": "Dessert & pastry-inspired creations",
+      "order": 9
+    },
+    {
+      "name": "Wax Melts",
+      "slug": "wax-melts",
+      "tagline": "Heart-shaped aromatic wax melts",
+      "order": 10
+    },
+    {
+      "name": "Christmas Collection",
+      "slug": "christmas-collection",
+      "tagline": "Festive layered glasses & snowflakes",
+      "order": 11
+    },
+    {
+      "name": "Sunflower Candle",
+      "slug": "sunflower-candle",
+      "tagline": "Golden layered sunflower jar candles",
+      "order": 12
+    },
+    {
+      "name": "Gypsum Product Collection",
+      "slug": "gypsum-product-collection",
+      "tagline": "Fluted gypsum trinket jars & holders",
+      "order": 13
+    },
+    {
+      "name": "Flower Bouquet",
+      "slug": "flower-bouquet",
+      "tagline": "Floral candle bouquets & arrangements",
+      "order": 14
+    },
+    {
+      "name": "Glass Candles",
+      "slug": "glass-candles",
+      "tagline": "Minimal single & double-layered glasses",
+      "order": 15
+    },
+    {
+      "name": "Jar Candles (one Colour)",
+      "slug": "jar-candles-one-colour",
+      "tagline": "Classic monochrome glass jar candles",
+      "order": 16
+    },
+    {
+      "name": "Beautiful Urlis",
+      "slug": "beautiful-urlis",
+      "tagline": "Traditional floral & festive candle urlis",
+      "order": 17
+    },
+    {
+      "name": "Pillar Candles",
+      "slug": "pillar-candles",
+      "tagline": "Clean-burning cup pillar candles",
+      "order": 18
+    },
+    {
+      "name": "Unique Designs",
+      "slug": "unique-designs",
+      "tagline": "Signature statement pieces & custom gifts",
+      "order": 19
+    }
+  ],
+  "products": [
+    {
+      "name": "Sunflower Candle",
+      "slug": "sunflower-candle",
+      "price": "15.00",
+      "burn_time": "Burn Time: More than 15 minutes",
+      "description": "Handmade sunflower-shaped floating/accent candle.",
+      "collections": [
+        "flower-candles"
+      ],
+      "image": "products/sunflower-candle.jpg",
+      "display_order": 1
+    },
+    {
+      "name": "Daisy Flower",
+      "slug": "daisy-flower",
+      "price": "20.00",
+      "burn_time": "Burn Time: More than 20 minutes",
+      "description": "Delicate daisy flower candle, ideal for festive trays & favours.",
+      "collections": [
+        "flower-candles"
+      ],
+      "image": "products/daisy-flower.jpg",
+      "display_order": 2
+    },
+    {
+      "name": "Rose candle",
+      "slug": "rose-candle",
+      "price": "10.00",
+      "burn_time": "Burn Time: 10+ minutes",
+      "description": "Petite handcrafted rose candle for gifting and decor.",
+      "collections": [
+        "flower-candles"
+      ],
+      "image": "products/rose-candle.jpg",
+      "display_order": 3
+    },
+    {
+      "name": "Big peony flower",
+      "slug": "big-peony-flower",
+      "price": "50.00",
+      "burn_time": "Color customizable",
+      "description": "Color can be customized according to your preference.",
+      "collections": [
+        "flower-candles"
+      ],
+      "image": "products/big-peony-flower.jpg",
+      "display_order": 4
+    },
+    {
+      "name": "Tealight small",
+      "slug": "tealight-small",
+      "price": "5.00",
+      "burn_time": "Standard burn",
+      "description": "Affordable classic small white tealight candle.",
+      "collections": [
+        "the-most-cheapest-candle"
+      ],
+      "image": "products/tealight-small.jpg",
+      "display_order": 5
+    },
+    {
+      "name": "Mini Candle",
+      "slug": "mini-candle",
+      "price": "10.00",
+      "burn_time": "Burn Time: More than 10 minutes",
+      "description": "Assorted colorful mini flower and star shaped candles.",
+      "collections": [
+        "the-most-cheapest-candle"
+      ],
+      "image": "products/mini-candle.jpg",
+      "display_order": 6
+    },
+    {
+      "name": "Barfi candle",
+      "slug": "barfi-candle",
+      "price": "10.00",
+      "burn_time": "10+ minutes",
+      "description": "A cute and affordable little candle styled like classic kaju barfi.",
+      "collections": [
+        "the-most-cheapest-candle",
+        "mithai-candles"
+      ],
+      "image": "products/barfi-candle.jpg",
+      "display_order": 7
+    },
+    {
+      "name": "Modak candle",
+      "slug": "modak-candle",
+      "price": "10.00",
+      "burn_time": "Burn Time: 10+ minutes",
+      "description": "Traditional modak-shaped festive candle.",
+      "collections": [
+        "the-most-cheapest-candle",
+        "mithai-candles"
+      ],
+      "image": "products/modak-candle.jpg",
+      "display_order": 8
+    },
+    {
+      "name": "Scented Modak Candle",
+      "slug": "scented-modak-candle",
+      "price": "20.00",
+      "burn_time": "Burning Time: 10+ minutes",
+      "description": "Fragrant scented modak-shaped candle for festive gifting.",
+      "collections": [
+        "the-most-cheapest-candle"
+      ],
+      "image": "products/scented-modak-candle.jpg",
+      "display_order": 9
+    },
+    {
+      "name": "Scented Barfi Candle",
+      "slug": "scented-barfi-candle",
+      "price": "20.00",
+      "burn_time": "Burning Time: 20+ minutes",
+      "description": "Fragrant scented barfi candle with soft aroma.",
+      "collections": [
+        "the-most-cheapest-candle"
+      ],
+      "image": "products/scented-barfi-candle.jpg",
+      "display_order": 10
+    },
+    {
+      "name": "Boss teddy candle",
+      "slug": "boss-teddy-candle",
+      "price": "30.00",
+      "burn_time": "Burn Time: More than 20 minutes",
+      "description": "Cute sunglasses-wearing boss teddy bear candle.",
+      "collections": [
+        "teddy-bear"
+      ],
+      "image": "products/boss-teddy-candle.jpg",
+      "display_order": 11
+    },
+    {
+      "name": "Teddy bear Candle",
+      "slug": "teddy-bear-candle",
+      "price": "30.00",
+      "burn_time": "Burn Time: More than 20 minutes",
+      "description": "Charming handmade teddy bear shaped candle.",
+      "collections": [
+        "teddy-bear"
+      ],
+      "image": "products/teddy-bear-candle.jpg",
+      "display_order": 12
+    },
+    {
+      "name": "Teddy Heart in a tea light candle",
+      "slug": "teddy-heart-in-a-tea-light-candle",
+      "price": "70.00",
+      "burn_time": "Burn Time: More than 3 hours",
+      "description": "Teddy holding a heart topper nestled in a tealight candle.",
+      "collections": [
+        "teddy-bear"
+      ],
+      "image": "products/teddy-heart-in-a-tea-light-candle.jpg",
+      "display_order": 13
+    },
+    {
+      "name": "6 pieces set (6 different colours)",
+      "slug": "6-pieces-set-6-different-colours",
+      "price": "20.00",
+      "burn_time": "Unscented set",
+      "description": "They are unscented colorful tealights (set of 6).",
+      "collections": [
+        "tealight-collection"
+      ],
+      "image": "products/6-pieces-set-6-different-colours.jpg",
+      "display_order": 14
+    },
+    {
+      "name": "Hibiscus tealight candle(scented)",
+      "slug": "hibiscus-tealight-candle-scented",
+      "price": "15.00",
+      "burn_time": "Burn Time: 4+ hours",
+      "description": "Scented hibiscus flower moulded tealight candle.",
+      "collections": [
+        "tealight-collection"
+      ],
+      "image": "products/hibiscus-tealight-candle-scented.jpg",
+      "display_order": 15
+    },
+    {
+      "name": "Tealight (Big)",
+      "slug": "tealight-big",
+      "price": "10.00",
+      "burn_time": "Burn Time: 3+ hours",
+      "description": "Large long-burning classic white tealight candle.",
+      "collections": [
+        "tealight-collection"
+      ],
+      "image": "products/tealight-big.jpg",
+      "display_order": 16
+    },
+    {
+      "name": "Scented tealight candle",
+      "slug": "scented-tealight-candle",
+      "price": "25.00",
+      "burn_time": "Burn Time: 2+ hours",
+      "description": "Aromatic hand-poured scented tealight candle.",
+      "collections": [
+        "tealight-collection"
+      ],
+      "image": "products/scented-tealight-candle.jpg",
+      "display_order": 17
+    },
+    {
+      "name": "polycarbonate black Tealight candle",
+      "slug": "polycarbonate-black-tealight-candle",
+      "price": "30.00",
+      "burn_time": "Burn Time: 4+ hours",
+      "description": "Sleek black polycarbonate cup tealight candle.",
+      "collections": [
+        "tealight-collection"
+      ],
+      "image": "products/polycarbonate-black-tealight-candle.jpg",
+      "display_order": 18
+    },
+    {
+      "name": "Shaped Tea light candle",
+      "slug": "shaped-tea-light-candle",
+      "price": "15.00",
+      "burn_time": "Burn Time: More than 2 hours",
+      "description": "Flower and heart shaped decorative tealight candles.",
+      "collections": [
+        "tealight-collection"
+      ],
+      "image": "products/shaped-tea-light-candle.jpg",
+      "display_order": 19
+    },
+    {
+      "name": "6pc white tea light candle (Big)",
+      "slug": "6pc-white-tea-light-candle-big",
+      "price": "50.00",
+      "burn_time": "Long burn per piece",
+      "description": "Pack of 6 big white tealight candles for extended glow.",
+      "collections": [
+        "tealight-collection"
+      ],
+      "image": "products/6pc-white-tea-light-candle-big.jpg",
+      "display_order": 20
+    },
+    {
+      "name": "At top mini love , second layer is white, at the bottom gel",
+      "slug": "at-top-mini-love-second-layer-white-bottom-gel",
+      "price": "180.00",
+      "burn_time": "Long burn glass",
+      "description": "Three-layer love glass candle with mini hearts on top, creamy white center, and heart gel base.",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/at-top-mini-love-second-layer-white-bottom-gel.jpg",
+      "display_order": 21
+    },
+    {
+      "name": "Bowl couple candle",
+      "slug": "bowl-couple-candle",
+      "price": "180.00",
+      "burn_time": "Custom fragrance",
+      "description": "Available Fragrances: Lavender, Jasmine, Rose and more.",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/bowl-couple-candle.jpg",
+      "display_order": 22
+    },
+    {
+      "name": "Love gel at bottom and white at the top",
+      "slug": "love-gel-at-bottom-and-white-at-the-top",
+      "price": "150.00",
+      "burn_time": "Layered glass",
+      "description": "Romantic heart-embedded red gel base topped with creamy white wax.",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/love-gel-at-bottom-and-white-at-the-top.jpg",
+      "display_order": 23
+    },
+    {
+      "name": "Heart stick candle",
+      "slug": "heart-stick-candle",
+      "price": "10.00",
+      "burn_time": "Burn Time: 10+ minutes",
+      "description": "Cute heart-on-stick accent candle for cakes & decor.",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/heart-stick-candle.jpg",
+      "display_order": 24
+    },
+    {
+      "name": "Couple candle",
+      "slug": "couple-candle",
+      "price": "80.00",
+      "burn_time": "Burn Time: More than 4+ hours",
+      "description": "Sculpted embracing couple pillar candle (long burn when placed on a dish).",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/couple-candle.jpg",
+      "display_order": 25
+    },
+    {
+      "name": "Double layered heart candle (80ml, 120ml)",
+      "slug": "double-layered-heart-candle-80ml-120ml",
+      "price": "120.00",
+      "burn_time": "Burn Time: More than 25 hours",
+      "description": "Double layered glass candle topped with a mini heart wax accent.",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/double-layered-heart-candle-80ml-120ml.jpg",
+      "display_order": 26
+    },
+    {
+      "name": "Bowl love candle",
+      "slug": "bowl-love-candle",
+      "price": "150.00",
+      "burn_time": "Rose fragrance",
+      "description": "Fragrance: Rose. Glass bowl brimming with mini heart wax toppers.",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/bowl-love-candle.jpg",
+      "display_order": 27
+    },
+    {
+      "name": "Mini love candle",
+      "slug": "mini-love-candle",
+      "price": "10.00",
+      "burn_time": "Burn Time: 10+ minutes",
+      "description": "Mini floating/tealight heart candle in warm crimson.",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/mini-love-candle.jpg",
+      "display_order": 28
+    },
+    {
+      "name": "Bowl flower set",
+      "slug": "bowl-flower-set",
+      "price": "150.00",
+      "burn_time": "Rose fragrance",
+      "description": "Fragrance: Rose. Glass bowl arranged with five sculpted rose candles.",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/bowl-flower-set.jpg",
+      "display_order": 29
+    },
+    {
+      "name": "Love jam jar (80ml jar,120ml jar)",
+      "slug": "love-jam-jar-80ml-jar-120ml-jar",
+      "price": "150.00",
+      "burn_time": "Long burn jar",
+      "description": "Heart-packed red gel candle inside a gold-lidded jam jar (80ml / 120ml).",
+      "collections": [
+        "valentine-collection"
+      ],
+      "image": "products/love-jam-jar-80ml-jar-120ml-jar.jpg",
+      "display_order": 30
+    },
+    {
+      "name": "Mithai urli",
+      "slug": "mithai-urli",
+      "price": "180.00",
+      "burn_time": "Burn Time: 8+ hours",
+      "description": "Festive lotus urli filled with realistic laddu, barfi & gulab jamun wax sweets.",
+      "collections": [
+        "mithai-candles"
+      ],
+      "image": "products/mithai-urli.jpg",
+      "display_order": 31
+    },
+    {
+      "name": "Rasgulla candle",
+      "slug": "rasgulla-candle",
+      "price": "180.00",
+      "burn_time": "Burn Time: 6+ hours",
+      "description": "Bowl of lifelike white rasgulla candles with saffron strands.",
+      "collections": [
+        "mithai-candles"
+      ],
+      "image": "products/rasgulla-candle.jpg",
+      "display_order": 32
+    },
+    {
+      "name": "Rasmalai candle",
+      "slug": "rasmalai-candle",
+      "price": "180.00",
+      "burn_time": "Burn Time: 6+ hours",
+      "description": "Saffron-hued rasmalai dessert candle in a glass bowl.",
+      "collections": [
+        "mithai-candles"
+      ],
+      "image": "products/rasmalai-candle.jpg",
+      "display_order": 33
+    },
+    {
+      "name": "Gulab jamun candle",
+      "slug": "gulab-jamun-candle",
+      "price": "180.00",
+      "burn_time": "Burn Time: 6+ hours",
+      "description": "Rich syrupy-look gulab jamun candle set in a festive bowl.",
+      "collections": [
+        "mithai-candles"
+      ],
+      "image": "products/gulab-jamun-candle.jpg",
+      "display_order": 34
+    },
+    {
+      "name": "Pink Rasgulla candle",
+      "slug": "pink-rasgulla-candle",
+      "price": "180.00",
+      "burn_time": "Burn Time: 6+ hours",
+      "description": "Blush pink rasgulla dessert candle set in a glass bowl.",
+      "collections": [
+        "mithai-candles"
+      ],
+      "image": "products/pink-rasgulla-candle.jpg",
+      "display_order": 35
+    },
+    {
+      "name": "Strawberry jam jar small (80ml)",
+      "slug": "strawberry-jam-jar-small-80ml",
+      "price": "180.00",
+      "burn_time": "Burn Time: 30+ hours",
+      "description": "80ml glass jar packed with wax strawberries in berry gel.",
+      "collections": [
+        "strawberry-jam-jar"
+      ],
+      "image": "products/strawberry-jam-jar-small-80ml.jpg",
+      "display_order": 36
+    },
+    {
+      "name": "Big strawberry jam jar (200ml)",
+      "slug": "big-strawberry-jam-jar-200ml",
+      "price": "340.00",
+      "burn_time": "Burn Time: 120+ hours",
+      "description": "200ml large glass jar filled with strawberry wax embeds.",
+      "collections": [
+        "strawberry-jam-jar"
+      ],
+      "image": "products/big-strawberry-jam-jar-200ml.jpg",
+      "display_order": 37
+    },
+    {
+      "name": "Strawberry jam jar medium (150ml)",
+      "slug": "strawberry-jam-jar-medium-150ml",
+      "price": "250.00",
+      "burn_time": "Burn Time: 80+ hours",
+      "description": "150ml gold-lidded strawberry jam jar candle.",
+      "collections": [
+        "strawberry-jam-jar"
+      ],
+      "image": "products/strawberry-jam-jar-medium-150ml.jpg",
+      "display_order": 38
+    },
+    {
+      "name": "coffee latte Small (80ml)",
+      "slug": "coffee-latte-small-80ml",
+      "price": "170.00",
+      "burn_time": "Burn Time: More than 30 hours",
+      "description": "80ml swirled coffee latte glass candle with rich mocha aroma.",
+      "collections": [
+        "coffee"
+      ],
+      "image": "products/coffee-latte-small-80ml.jpg",
+      "display_order": 39
+    },
+    {
+      "name": "Coffee latte jar Big ( 200ml)",
+      "slug": "coffee-latte-jar-big-200ml",
+      "price": "280.00",
+      "burn_time": "Burn Time: More than 100 hours",
+      "description": "200ml layered iced coffee latte jar candle with wax ice cubes.",
+      "collections": [
+        "coffee"
+      ],
+      "image": "products/coffee-latte-jar-big-200ml.jpg",
+      "display_order": 40
+    },
+    {
+      "name": "Coffee latte Big (120ml)",
+      "slug": "coffee-latte-big-120ml",
+      "price": "220.00",
+      "burn_time": "Burn Time: More than 50 hours",
+      "description": "120ml tall iced coffee latte glass candle.",
+      "collections": [
+        "coffee"
+      ],
+      "image": "products/coffee-latte-big-120ml.jpg",
+      "display_order": 41
+    },
+    {
+      "name": "Chocolate crumble cake with vanilla cream",
+      "slug": "chocolate-crumble-cake-with-vanilla-cream",
+      "price": "280.00",
+      "burn_time": "Long burn jar",
+      "description": "Chocolate Crumble Cake with Vanilla Cream layered dessert jar candle.",
+      "collections": [
+        "cake-and-cream"
+      ],
+      "image": "products/chocolate-crumble-cake-with-vanilla-cream.jpg",
+      "display_order": 42
+    },
+    {
+      "name": "Chocolate vanilla strawberry candle",
+      "slug": "chocolate-vanilla-strawberry-candle",
+      "price": "50.00",
+      "burn_time": "Multiple sizes available",
+      "description": "Different sizes are available. Pastry slice candle with whipped cream & strawberries.",
+      "collections": [
+        "cake-and-cream",
+        "unique-designs"
+      ],
+      "image": "products/chocolate-vanilla-strawberry-candle.jpg",
+      "display_order": 43
+    },
+    {
+      "name": "Choco caramel vanilla delight",
+      "slug": "choco-caramel-vanilla-delight",
+      "price": "180.00",
+      "burn_time": "80 ml glass",
+      "description": "80 ml layered chocolate, caramel, and vanilla dessert candle.",
+      "collections": [
+        "cake-and-cream"
+      ],
+      "image": "products/choco-caramel-vanilla-delight.jpg",
+      "display_order": 44
+    },
+    {
+      "name": "Orange wax melts",
+      "slug": "orange-wax-melts",
+      "price": "50.00",
+      "burn_time": "Heart melts pack",
+      "description": "Zesty sweet orange scented heart-shaped wax melts.",
+      "collections": [
+        "wax-melts"
+      ],
+      "image": "products/orange-wax-melts.jpg",
+      "display_order": 45
+    },
+    {
+      "name": "Rose wax melts",
+      "slug": "rose-wax-melts",
+      "price": "50.00",
+      "burn_time": "Heart melts pack",
+      "description": "Romantic rose petal scented heart-shaped wax melts.",
+      "collections": [
+        "wax-melts"
+      ],
+      "image": "products/rose-wax-melts.jpg",
+      "display_order": 46
+    },
+    {
+      "name": "Lemon wax melts",
+      "slug": "lemon-wax-melts",
+      "price": "50.00",
+      "burn_time": "Heart melts pack",
+      "description": "Refreshing citrus lemon scented heart-shaped wax melts.",
+      "collections": [
+        "wax-melts"
+      ],
+      "image": "products/lemon-wax-melts.jpg",
+      "display_order": 47
+    },
+    {
+      "name": "Lavender wax melts",
+      "slug": "lavender-wax-melts",
+      "price": "50.00",
+      "burn_time": "Heart melts pack",
+      "description": "Calming lavender scented heart-shaped wax melts.",
+      "collections": [
+        "wax-melts"
+      ],
+      "image": "products/lavender-wax-melts.jpg",
+      "display_order": 48
+    },
+    {
+      "name": "Citrus burst wax melts",
+      "slug": "citrus-burst-wax-melts",
+      "price": "50.00",
+      "burn_time": "Heart melts pack",
+      "description": "Citrus Burst scented pink heart-shaped wax melts.",
+      "collections": [
+        "wax-melts"
+      ],
+      "image": "products/citrus-burst-wax-melts.jpg",
+      "display_order": 49
+    },
+    {
+      "name": "Mogra wax melt",
+      "slug": "mogra-wax-melt",
+      "price": "50.00",
+      "burn_time": "Heart melts pack",
+      "description": "Classic Indian mogra jasmine scented wax melts.",
+      "collections": [
+        "wax-melts"
+      ],
+      "image": "products/mogra-wax-melt.jpg",
+      "display_order": 50
+    },
+    {
+      "name": "Jasmine wax melts",
+      "slug": "jasmine-wax-melts",
+      "price": "50.00",
+      "burn_time": "Heart melts pack",
+      "description": "Sweet golden jasmine scented heart-shaped wax melts.",
+      "collections": [
+        "wax-melts"
+      ],
+      "image": "products/jasmine-wax-melts.jpg",
+      "display_order": 51
+    },
+    {
+      "name": "Three layered christmas candle (large)",
+      "slug": "three-layered-christmas-candle-large",
+      "price": "280.00",
+      "burn_time": "Burn Time: More than 50 hours",
+      "description": "Festive red, white & evergreen three-layered glass candle.",
+      "collections": [
+        "christmas-collection"
+      ],
+      "image": "products/three-layered-christmas-candle-large.jpg",
+      "display_order": 52
+    },
+    {
+      "name": "Two layered christmas themed candle",
+      "slug": "two-layered-christmas-themed-candle",
+      "price": "150.00",
+      "burn_time": "80 ml glass",
+      "description": "Two Layer Christmas Glass Candle - 80 ml festive edition.",
+      "collections": [
+        "christmas-collection"
+      ],
+      "image": "products/two-layered-christmas-themed-candle.jpg",
+      "display_order": 53
+    },
+    {
+      "name": "Snowflake candle",
+      "slug": "snowflake-candle",
+      "price": "50.00",
+      "burn_time": "Holiday accent",
+      "description": "Crisp winter snowflake moulded candle.",
+      "collections": [
+        "christmas-collection"
+      ],
+      "image": "products/snowflake-candle.jpg",
+      "display_order": 54
+    },
+    {
+      "name": "Three layer big Sunflower jar (200ml)",
+      "slug": "three-layer-big-sunflower-jar-200ml",
+      "price": "350.00",
+      "burn_time": "Burn Time: 100+ hours",
+      "description": "Three-layer golden ombre 200ml jar topped with a sunflower bloom.",
+      "collections": [
+        "sunflower-candle"
+      ],
+      "image": "products/three-layer-big-sunflower-jar-200ml.jpg",
+      "display_order": 55
+    },
+    {
+      "name": "Double layer sunflower jar",
+      "slug": "double-layer-sunflower-jar",
+      "price": "160.00",
+      "burn_time": "Burn Time: More than 20 hours",
+      "description": "Warm two-tone peach and cream glass candle with sunflower topper.",
+      "collections": [
+        "sunflower-candle"
+      ],
+      "image": "products/double-layer-sunflower-jar.jpg",
+      "display_order": 56
+    },
+    {
+      "name": "One layer sunflower glass (80ml)",
+      "slug": "one-layer-sunflower-glass-80ml",
+      "price": "120.00",
+      "burn_time": "Burn Time: 30 hours",
+      "description": "Creamy white 80ml glass candle crowned with a sunflower.",
+      "collections": [
+        "sunflower-candle"
+      ],
+      "image": "products/one-layer-sunflower-glass-80ml.jpg",
+      "display_order": 57
+    },
+    {
+      "name": "single layer sunflower jar (200ml)",
+      "slug": "single-layer-sunflower-jar-200ml",
+      "price": "260.00",
+      "burn_time": "Burn Time: 100+ hours",
+      "description": "200ml white jar candle with gold lid and sunflower wax top.",
+      "collections": [
+        "sunflower-candle"
+      ],
+      "image": "products/single-layer-sunflower-jar-200ml.jpg",
+      "display_order": 58
+    },
+    {
+      "name": "Double layer sunflower jar",
+      "slug": "double-layer-sunflower-jar-200ml",
+      "price": "300.00",
+      "burn_time": "Burn Time: 100+ hours",
+      "description": "200ml double-layer golden sunflower jar candle with gold lid.",
+      "collections": [
+        "sunflower-candle"
+      ],
+      "image": "products/double-layer-sunflower-jar-200ml.jpg",
+      "display_order": 59
+    },
+    {
+      "name": "Trinket jar with daisy flower",
+      "slug": "trinket-jar-with-daisy-flower",
+      "price": "150.00",
+      "burn_time": "Handcrafted gypsum",
+      "description": "Fluted gypsum trinket jar filled with pastel daisy candle.",
+      "collections": [
+        "gypsum-product-collection"
+      ],
+      "image": "products/trinket-jar-with-daisy-flower.jpg",
+      "display_order": 60
+    },
+    {
+      "name": "trinket jar candle with little sunflower",
+      "slug": "trinket-jar-candle-with-little-sunflower",
+      "price": "180.00",
+      "burn_time": "Handcrafted gypsum",
+      "description": "Fluted gypsum trinket jar candle adorned with mini sunflowers.",
+      "collections": [
+        "gypsum-product-collection"
+      ],
+      "image": "products/trinket-jar-candle-with-little-sunflower.jpg",
+      "display_order": 61
+    },
+    {
+      "name": "gypsum trinket jar candle",
+      "slug": "gypsum-trinket-jar-candle",
+      "price": "120.00",
+      "burn_time": "Handcrafted gypsum",
+      "description": "Minimalist fluted gypsum lidded jar poured with scented wax.",
+      "collections": [
+        "gypsum-product-collection"
+      ],
+      "image": "products/gypsum-trinket-jar-candle.jpg",
+      "display_order": 62
+    },
+    {
+      "name": "Candle holder made out of gypsum",
+      "slug": "candle-holder-made-out-of-gypsum",
+      "price": "100.00",
+      "burn_time": "Reusable decor",
+      "description": "Fluted pedestal gypsum candle holder for pillars & tealights.",
+      "collections": [
+        "gypsum-product-collection"
+      ],
+      "image": "products/candle-holder-made-out-of-gypsum.jpg",
+      "display_order": 63
+    },
+    {
+      "name": "Candle holder  bouquet",
+      "slug": "candle-holder-bouquet",
+      "price": "300.00",
+      "burn_time": "Floral arrangement",
+      "description": "Blue and white wax flower bouquet set atop a fluted gypsum holder.",
+      "collections": [
+        "gypsum-product-collection"
+      ],
+      "image": "products/candle-holder-bouquet.jpg",
+      "display_order": 64
+    },
+    {
+      "name": "Gypsum flower peony",
+      "slug": "gypsum-flower-peony",
+      "price": "50.00",
+      "burn_time": "Gypsum decor",
+      "description": "Sculpted white gypsum peony flower keepsake.",
+      "collections": [
+        "gypsum-product-collection"
+      ],
+      "image": "products/gypsum-flower-peony.jpg",
+      "display_order": 65
+    },
+    {
+      "name": "Gypsum trinket jar",
+      "slug": "gypsum-trinket-jar",
+      "price": "100.00",
+      "burn_time": "Reusable jar",
+      "description": "Fluted white gypsum trinket jar with lid for jewelry or keepsakes.",
+      "collections": [
+        "gypsum-product-collection"
+      ],
+      "image": "products/gypsum-trinket-jar.jpg",
+      "display_order": 66
+    },
+    {
+      "name": "Flower bouquet in candle holder",
+      "slug": "flower-bouquet-in-candle-holder",
+      "price": "300.00",
+      "burn_time": "Gift arrangement",
+      "description": "Handcrafted floral candle bouquet arranged in a pedestal candle holder.",
+      "collections": [
+        "flower-bouquet"
+      ],
+      "image": "products/flower-bouquet-in-candle-holder.jpg",
+      "display_order": 67
+    },
+    {
+      "name": "Daisy flower bouquet",
+      "slug": "daisy-flower-bouquet",
+      "price": "30.00",
+      "burn_time": "Mini gift bouquet",
+      "description": "Single daisy candle wrapped in black floral bouquet wrap with ribbon.",
+      "collections": [
+        "flower-bouquet"
+      ],
+      "image": "products/daisy-flower-bouquet.jpg",
+      "display_order": 68
+    },
+    {
+      "name": "60 mL scented glass candle",
+      "slug": "60-ml-scented-glass-candle",
+      "price": "80.00",
+      "burn_time": "Custom fragrance",
+      "description": "For the fragrance we will ask you which scent you love best.",
+      "collections": [
+        "glass-candles"
+      ],
+      "image": "products/60-ml-scented-glass-candle.jpg",
+      "display_order": 69
+    },
+    {
+      "name": "60 mL unscented glass candle",
+      "slug": "60-ml-unscented-glass-candle",
+      "price": "60.00",
+      "burn_time": "Unscented",
+      "description": "Clean-burning 60 ml tinted glass candle.",
+      "collections": [
+        "glass-candles"
+      ],
+      "image": "products/60-ml-unscented-glass-candle.jpg",
+      "display_order": 70
+    },
+    {
+      "name": "Double layered Small glass (80ml)",
+      "slug": "double-layered-small-glass-80ml",
+      "price": "150.00",
+      "burn_time": "Burn Time: 20+ hours",
+      "description": "Two-tone 80ml layered glass candle.",
+      "collections": [
+        "glass-candles"
+      ],
+      "image": "products/double-layered-small-glass-80ml.jpg",
+      "display_order": 71
+    },
+    {
+      "name": "Double layer big glass (120ml)",
+      "slug": "double-layer-big-glass-120ml",
+      "price": "170.00",
+      "burn_time": "Burn Time: 40+ hours",
+      "description": "Two-tone 120ml big layered glass candle.",
+      "collections": [
+        "glass-candles"
+      ],
+      "image": "products/double-layer-big-glass-120ml.jpg",
+      "display_order": 72
+    },
+    {
+      "name": "Small glass (80 ml)",
+      "slug": "small-glass-80-ml",
+      "price": "110.00",
+      "burn_time": "Burn Time: 20+ hours",
+      "description": "80 ml single-color tinted glass candle.",
+      "collections": [
+        "glass-candles"
+      ],
+      "image": "products/small-glass-80-ml.jpg",
+      "display_order": 73
+    },
+    {
+      "name": "Big glass (120ml)",
+      "slug": "big-glass-120ml",
+      "price": "150.00",
+      "burn_time": "Burn Time: 40+ hours",
+      "description": "120ml deep-toned single-color glass candle.",
+      "collections": [
+        "glass-candles"
+      ],
+      "image": "products/big-glass-120ml.jpg",
+      "display_order": 74
+    },
+    {
+      "name": "Medium jar (150ml)",
+      "slug": "medium-jar-150ml",
+      "price": "180.00",
+      "burn_time": "Burn Time: 80+ hours",
+      "description": "150ml single-colour glass jar candle.",
+      "collections": [
+        "jar-candles-one-colour"
+      ],
+      "image": "products/medium-jar-150ml.jpg",
+      "display_order": 75
+    },
+    {
+      "name": "small jar (80ml)",
+      "slug": "small-jar-80ml",
+      "price": "120.00",
+      "burn_time": "Burn Time: 20+ hours",
+      "description": "80ml single-colour glass jar candle with gold lid.",
+      "collections": [
+        "jar-candles-one-colour"
+      ],
+      "image": "products/small-jar-80ml.jpg",
+      "display_order": 76
+    },
+    {
+      "name": "Big jar (200ml)",
+      "slug": "big-jar-200ml",
+      "price": "280.00",
+      "burn_time": "Burn Time: 100+ hours",
+      "description": "200ml classic white single-colour jar candle.",
+      "collections": [
+        "jar-candles-one-colour"
+      ],
+      "image": "products/big-jar-200ml.jpg",
+      "display_order": 77
+    },
+    {
+      "name": "Rose urli (3.5 inch)",
+      "slug": "rose-urli-3-5-inch",
+      "price": "160.00",
+      "burn_time": "Color customizable",
+      "description": "Any kind of color customisation is available. 3.5 inch rose urli candle.",
+      "collections": [
+        "beautiful-urlis"
+      ],
+      "image": "products/rose-urli-3-5-inch.jpg",
+      "display_order": 78
+    },
+    {
+      "name": "sunflower urli (3.5 inch)",
+      "slug": "sunflower-urli-3-5-inch",
+      "price": "160.00",
+      "burn_time": "Color customizable",
+      "description": "Handcrafted 3.5 inch sunflower lotus urli candle.",
+      "collections": [
+        "beautiful-urlis"
+      ],
+      "image": "products/sunflower-urli-3-5-inch.jpg",
+      "display_order": 79
+    },
+    {
+      "name": "Peacock urli Sunflower version",
+      "slug": "peacock-urli-sunflower-version",
+      "price": "400.00",
+      "burn_time": "Color customizable",
+      "description": "Grand peacock urli surrounded by sunflower tealights. Color customizable.",
+      "collections": [
+        "beautiful-urlis",
+        "unique-designs"
+      ],
+      "image": "products/peacock-urli-sunflower-version.jpg",
+      "display_order": 80
+    },
+    {
+      "name": "Daisy urli (3.5 inch)",
+      "slug": "daisy-urli-3-5-inch",
+      "price": "160.00",
+      "burn_time": "Color customizable",
+      "description": "Any kind of colour customisation is available. 3.5 inch daisy urli.",
+      "collections": [
+        "beautiful-urlis"
+      ],
+      "image": "products/daisy-urli-3-5-inch.jpg",
+      "display_order": 81
+    },
+    {
+      "name": "Barfi + modak urli",
+      "slug": "barfi-modak-urli",
+      "price": "160.00",
+      "burn_time": "Custom fragrance",
+      "description": "Available Fragrances: Lavender, Jasmine, Rose and more.",
+      "collections": [
+        "beautiful-urlis",
+        "mithai-candles"
+      ],
+      "image": "products/barfi-modak-urli.jpg",
+      "display_order": 82
+    },
+    {
+      "name": "Barfi + laddu + naru urli (3.5 inch)",
+      "slug": "barfi-laddu-naru-urli-3-5-inch",
+      "price": "180.00",
+      "burn_time": "Custom fragrance",
+      "description": "Available Fragrances: Lavender, Jasmine, Rose and more. 3.5 inch festive urli.",
+      "collections": [
+        "beautiful-urlis"
+      ],
+      "image": "products/barfi-laddu-naru-urli-3-5-inch.jpg",
+      "display_order": 83
+    },
+    {
+      "name": "Barfi + laddu + barfi urli (3.5 inch)",
+      "slug": "barfi-laddu-barfi-urli-3-5-inch",
+      "price": "180.00",
+      "burn_time": "Custom fragrance",
+      "description": "Available Fragrances: Lavender, Jasmine, Rose and more. 3.5 inch festive urli.",
+      "collections": [
+        "beautiful-urlis"
+      ],
+      "image": "products/barfi-laddu-barfi-urli-3-5-inch.jpg",
+      "display_order": 84
+    },
+    {
+      "name": "Cup pillar candle (unscented)",
+      "slug": "cup-pillar-candle-unscented",
+      "price": "25.00",
+      "burn_time": "Unscented pillar",
+      "description": "Clean-burning unscented cup pillar candle.",
+      "collections": [
+        "pillar-candles"
+      ],
+      "image": "products/cup-pillar-candle-unscented.jpg",
+      "display_order": 85
+    },
+    {
+      "name": "Cup pillar candle (Scented)",
+      "slug": "cup-pillar-candle-scented",
+      "price": "35.00",
+      "burn_time": "Scented pillar",
+      "description": "Warm aromatic scented cup pillar candle.",
+      "collections": [
+        "pillar-candles"
+      ],
+      "image": "products/cup-pillar-candle-scented.jpg",
+      "display_order": 86
+    },
+    {
+      "name": "Two teddy love in glass (Big)",
+      "slug": "two-teddy-love-in-glass-big",
+      "price": "210.00",
+      "burn_time": "Color customizable",
+      "description": "If you want to change the color of teddy bears or glass, custom orders are welcome.",
+      "collections": [
+        "unique-designs"
+      ],
+      "image": "products/two-teddy-love-in-glass-big.jpg",
+      "display_order": 87
+    }
+  ]
+}

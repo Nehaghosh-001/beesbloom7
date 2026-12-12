@@ -1,0 +1,8 @@
+Django>=6.0,<7.0
+djangorestframework>=3.15
+django-cors-headers>=4.3
+PyMySQL>=1.1
+psycopg[binary]>=3.2
+python-dotenv>=1.0
+pillow>=10.0
+vercel-blob>=0.5.0,<1.0
