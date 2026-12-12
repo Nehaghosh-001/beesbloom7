@@ -1,4 +1,6 @@
-# Bees Bloom
+# beesbloom7
+
+## Bees Bloom
 
 Bees Bloom is a Vite/React storefront with a Django REST API and private payment-receipt uploads.
 
